@@ -16,17 +16,19 @@ header {
     box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
     display: flex;
     width: 100%;
+    font-family: 'Times New Roman', Times, serif;
     justify-content: space-between;
     align-items: center;
-    padding: 20px 30px;
+    padding: 10px 30px;
     box-sizing: border-box;
 }
 
 .logo {
     color: #D4AF72;
-    font-size: 1.4rem;
+    font-size: 1.9rem;
     font-weight: bold;
     pointer-events: none;
+    font-family: 'brush script mt', cursive;
 }
 
 .logo-brand {
@@ -53,12 +55,24 @@ header {
     padding: 10px 20px;
     cursor: pointer;
     font-weight: bold;
+    font-family: 'times new roman', serif;
+    transition: background-color 0.4s ease-in-out;
 }
 
 .headerbutton a {
     color: #D4AF72;
     text-decoration: none;
     font-weight: bold;
+    transition: color 0.4s ease-in-out;
+    padding: 20px 10px;
+}
+
+.headerbutton:hover {
+    color: #332820;
+    background-color: #D4AF72;
+}
+ .headerbutton a:hover {
+    color: #332820;
 }
 
 .nav {
@@ -140,7 +154,6 @@ header {
 
     .hero-content h1 {
         display: flex;
-        font-size: 100vw;
         text-align: center;
     }
 
@@ -148,8 +161,9 @@ header {
 
 .hero-content {
     margin: 0px;
+    margin-bottom: 500px;
     padding: 250px 80px 0px;
-    text-align:center;
+    text-align: center;
     color: #D4AF72;
     position: relative;
     inset: 0;
@@ -158,13 +172,14 @@ header {
     display: flex;
     justify-content: center;
     text-align: center;
-    font-family: 'Brush Script MT', cursive;
+    font-family: 'times new roman', serif;
 }
 
 .hero-content h1 {
+    position: absolute;
     background: transparent;
-    margin: 0;
-    font-size: clamp(2.5rem, 6vw, 5rem);
+    margin: 0px 10vw 0px;
+    font-size: 10vw;
     text-shadow: 0 4px 18px rgba(122, 108, 69, 0.55);
 }
 
@@ -187,21 +202,60 @@ header {
     background-size: cover;
 }
 
-.about-section {
-    z-index: 6;
-    margin: 10px 0px;
-    background: rgba(255, 255, 255, 0.52);
+.about{
+    scroll-margin-top: 80px;
+    position: absolute;
+    z-index: 2;
     display: flex;
-    flex-direction: column;
-    align-items: left;
     justify-content: center;
-    padding: 50px 20px;
-    background-color: #332820;
+    align-items: top;
+    padding: 10px 10px;
+    margin: 200px 30px;
+    background: rgba(51, 40, 32, 0.32);
+    backdrop-filter: blur(22px);
+    -webkit-backdrop-filter: blur(22px);
+    border-bottom: 1px solid rgba(212, 175, 114, 0.35);
+    box-shadow: 2px 8px 24px rgba(0, 0, 0, 0.18);
+    border-radius: 30px;
     color: #D4AF72;
 }
+.about h2 {
+    flex: 1;
+    text-align: left;
+    padding: 10px 30px;
+    font-family: 'times new roman', serif;
+    font-size: clamp(2.5rem, 6vw, 3rem);
+    text-shadow: 0 4px 18px rgb(0, 0, 0);
+    margin: 10px 0px;
+    margin-bottom: 50px;
+}
 
-.about-content h2 {
-    font-size: clamp(2rem, 5vw, 3rem);
-    margin-bottom: 20px;
-    font-family: 'Brush Script MT', cursive;
+.about p {
+    flex: 1;
+    margin: 10px 50px;
+    padding: 0px 100px 10px;
+    word-break: break-word;
+    text-align: center;
+    font-family: 'times new roman', serif;
+    font-size: clamp(0.25rem, 1.75vw, 10rem);
+    word-spacing: 5px;
+    line-height: 2.5;
+    text-shadow: 0 4px 18px rgb(0, 0, 0);
+}
+
+.about-image {
+    margin: 10px 20px;
+    width: 100%;
+    max-width: 100%;
+    z-index: 1;
+    position: relative;
+}
+
+.about-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 35px;
+    border: #d4ae7249 0.1px solid;
+    -webkit-mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 1)50%, rgba(0, 0, 0, 0));
 }
